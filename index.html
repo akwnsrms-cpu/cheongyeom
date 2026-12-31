@@ -2404,8 +2404,8 @@ body {
     if (CONFIG.PAYMENT_URL) {
       payLink.href = CONFIG.PAYMENT_URL;
       payLink.classList.remove('hidden');
-      payLink.textContent = `결제 · 신청하러 가기 (${CONFIG.PRICE_TEXT})`;
-      $('pay-note').textContent = '버튼을 누르면 결제 페이지가 열려. 결제 후 위 신청 정보를 같이 보내 주면 리포트 제작 시작할게.';
+      payLink.textContent = `카카오톡 오픈채팅으로 신청하기 (${CONFIG.PRICE_TEXT})`;
+      $('pay-note').textContent = '버튼을 누르면 카카오톡 오픈채팅방이 열려. 위 신청 정보를 복사해 보내 주면 입금 안내 후 최대 24시간 이내에 맞춤 PDF 리포트를 보내 줄게.';
     } else {
       payLink.classList.add('hidden');
       payLink.removeAttribute('href');
